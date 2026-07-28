@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haru Bento</title>
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon-180x180.png">
+
+    <link rel="stylesheet" href="../coding/css/style.css">
+    <link rel="stylesheet" href="../coding/js/slick.css">
+
+    <script src="../coding/js/jquery-3.7.1.min.js"></script>
+    <script src="../coding/js/slick.min.js"></script>
+    <script src="../coding/js/index.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="inner-h">
+            <h1>
+                <a href="#"><img src="images/logo_284x120.png" alt="logo" width="284" height="120"></a>
+            </h1>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navi">
+                <ul class="flex">
+                    <li>
+                        <a href="#service">
+                            <img class="sakura" src="./images/sakura_110x110.png" alt="sakura" width="35" height="35">
+                            <span>サービス</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#menu">
+                            <img class="sakura" src="./images/sakura_110x110.png" alt="sakura" width="35" height="35">    
+                            <span>人気メニュー</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#plan">
+                            <img class="sakura" src="./images/sakura_110x110.png" alt="sakura" width="35" height="35">
+                            <span>料金プラン</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#faq">
+                            <img class="sakura" src="./images/sakura_110x110.png" alt="sakura" width="35" height="35"> 
+                            <span>よくある質問</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact">
+                            <img class="sakura" src="./images/sakura_110x110.png" alt="sakura" width="35" height="35"> 
+                            お問い合わせ
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>   
+    </header>
+    
+    <main>
+
+        <section class="inner-top">
+            <div class="top-text">
+                <h1>3分で完成する健康弁当</h1>
+                <p>忙しい毎日に、栄養バランスの良い食事を。</p>
+                <p>管理栄養士監修の冷凍弁当をご自宅までお届けします。</p>
+            </div>
+
+            <div class="slider">
+                <div>
+                    <img src="../coding/images/m1_1000x667.png" alt="HaruBentoのお弁当1" width="800" height="534">
+                </div>
+                <div>
+                    <img src="../coding/images/m2_1000x667.png" alt="HaruBentoのお弁当2" width="800" height="534">
+                </div>
+            </div>
+
+            <div class="btn">
+                <a href="#plan" class="btn-plan">プランを見る</a>
+            </div>
+        </section>
+
+        <section id="service" class="fade-up">
+            <h2><span>Haru Bentoとは？</span></h2>
+            <p class="title">毎日をもっと健康で、もっと手軽に。</p>
+            <p class="subtitle">Haru Bentoは、<br>忙しい方でも手軽に栄養バランスの良い食事を楽しめる冷凍宅配弁当サービスです。</p>
+            <ul class="list">
+                <li class="item"><img src="images/sakura_110x110.png" alt="" >
+                    <span>管理栄養士監修</span>
+                </li>
+                <li class="item"><img src="images/sakura_110x110.png" alt="" >
+                    <span>栄養バランスの<br>良いメニュー</span>
+                </li>
+                <li class="item"><img src="images/sakura_110x110.png" alt="" >
+                    <span>新鮮な食材を使用</span>
+                </li>
+                <li class="item"><img src="images/sakura_110x110.png" alt="" >
+                    <span>電子レンジで約3分</span>
+                </li>
+                <li class="item"><img src="images/sakura_110x110.png" alt="" >
+                    <span>全国配送対応</span>
+                </li>
+            </ul>
+        </section>
+        
+        <section id="menu">
+            <h2><span>人気メニュー</span></h2>
+            <div class="menu">
+                <figure class="menu-box">
+                    <img src="images/bento_chicken_200x322.png">
+                    <figcaption>
+                        <h3>チキン弁当</h3>
+                        <p>ジューシーな鶏肉と彩り野菜をバランスよく組み合わせました。</p>
+                    </figcaption>
+                </figure>
+                <figure class="menu-box">
+                    <img src="images/bento_salmon_200x322.png">
+                    <figcaption>
+                        <h3>サーモン弁当</h3>
+                        <p>脂ののったサーモンと季節の野菜を使用しています。</p>
+                    </figcaption>
+                </figure>
+                <figure class="menu-box">
+                    <img src="images/bento_veg_200x322.png">
+                    <figcaption> 
+                        <h3>ベジタブル弁当</h3>
+                        <p>たっぷり野菜を使用したヘルシーで彩り豊かなお弁当です。</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="plan" id="plan">
+            <h2><span>料金プラン</span></h2>
+            <div class="plan-list">
+                <div class="plan-card">
+                    <h3>5食プラン</h3>
+                    <p class="price">¥4,980</p>
+                    <p>気軽に始めたい方におすすめ。</p>
+                    <a href="#contact" class="plan-btn">申し込む</a>
+                </div>
+                <div class="plan-card popular">
+                    <h3>10食プラン</h3>
+                    <p class="price">¥8,980</p>
+                    <p>人気No.1プラン</p>
+                    <a href="#contact" class="plan-btn">申し込む</a>
+                </div>
+                <div class="plan-card">
+                    <h3>20食プラン</h3>
+                    <p class="price">¥16,980</p>
+                    <p>まとめ買いでお得。</p>
+                    <a href="#contact" class="plan-btn">申し込む</a>   
+                </div>
+            </div>
+        </section>
+
+        <section class="flow" >
+            <h2><span>ご利用の流れ</span></h2>
+            <div class="flow-list">
+                <div class="flow-card">
+                    <div class="number">1</div>
+                    <img src="../coding/images/formicon.png" alt="">
+                    <h3>プランを選ぶ</h3>
+                    <p>ご希望のプランを選択します。</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="flow-card">
+                    <div class="number">2</div>
+                    <img src="../coding/images/transporticon.png" alt="">
+                    <h3>ご自宅へお届け</h3>
+                    <p>冷凍便で新鮮なまま配送します。</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="flow-card">
+                    <div class="number">3</div>
+                    <img src="../coding/images/bentoicon.png" alt="">
+                    <h3>電子レンジで約3分</h3>
+                    <p>温めるだけですぐにお召し上がりいただけます。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="fade-up">
+            <h2><span>お客様の声</span></h2>
+            <div class="opinion">
+                <div class="text-op">
+                    <img src="../coding/images/good_service_icon.png" alt="5 star" width="100">
+                    <p>毎日の食事作りがとても楽になりました。<br>味もおいしく続けやすいです。</p>
+                    <p>東京都 30代女性</p>
+                </div>
+                <div class="text-op">
+                    <img src="../coding/images/good_service_icon.png" alt="5 star" width="100">
+                    <p>仕事が忙しくても<br>健康的な食事ができて助かっています。</p>
+                    <p>神奈川県 40代男性</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq fade-up" id="faq">
+            <h2><span>よくあるご質問</span></h2>
+            
+            <div>
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. 冷凍のお弁当でも美味しいですか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. はい。専属の管理栄養士が監修し、素材の味や食感を大切に調理しています。電子レンジで温めるだけで、手軽に美味しくお召し上がりいただけます。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. どのくらい保存できますか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. 冷凍庫で約3ヶ月保存できます。忙しい日の食事や、ストック用のお弁当としてもおすすめです。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. 注文後、どのくらいで届きますか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. ご注文から最短○日でご自宅までお届けします。詳しい配送日は注文時にご確認いただけます</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. 電子レンジだけで食べられますか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. はい。冷凍のまま電子レンジで温めるだけで、簡単にお召し上がりいただけます。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. メニューは選べますか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. はい。人気メニューの中から、お好みに合わせてお選びいただけます。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                    <span>Q. 定期購入を解約できますか？</span> 
+                    <span class="plus">+</span>
+                    </div>
+                    <div class="answer">
+                        <p>A. はい。いつでも変更・解約が可能です。お気軽にご利用ください。</p>
+                    </div>
+                </div>
+            </div>
+                
+        </section>
+
+        <section class="contact fade-up" id="contact">
+            <h2><span>お問い合わせ</span></h2>
+            <p class="contact-text"></p>
+
+            <form>
+                <div class="form-group">
+                    <label for="name">お名前</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">お問い合わせ内容</label>
+                    <textarea name="message" id="message" rows="6" required></textarea>
+                </div>
+                <button type="submit">送信する</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <a href="#"><img src="images/logo_284x120.png" alt="logo" width="284" height="120"></a>
+            <address>
+                <p><span>Haru Bento</span></p>
+                <p>〒150-0001</p>
+                <p>東京都渋谷区</p>
+
+                <p>TEL：03-1234-5678</p>
+                <p>MAIL：<a href="mailto:info@harubento.jp">info@harubento.jp</a></p>
+                <p>営業時間：9:00〜18:00</p>
+            </address>
+        </div>
+    
+        <p><small>&copy;2026 Haru Bento All Rights Reserved.</small></p>
+
+    </footer>
+
+    <div class="to-top">
+        <a href="#"><img src="images/to-top_110x110.png" alt="ページの先頭に戻る" width="100" height="100"></a>
+    </div>
+</body>
+
+</html>
